@@ -1,1 +1,1 @@
-![](https://i.ibb.co/HDZzKrCY/DUMBFAGITPETLORD.png)
+![Fagit, Feb. 2025](https://i.ibb.co/HDZzKrCY/DUMBFAGITPETLORD.png)
