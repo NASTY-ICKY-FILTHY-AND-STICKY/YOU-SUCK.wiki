@@ -1,0 +1,1 @@
+![Brutus, Jan. 2025](https://i.ibb.co/cCVSfft/Untitled42-1.png)
